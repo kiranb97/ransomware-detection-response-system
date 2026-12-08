@@ -1,0 +1,24 @@
+watch_paths:
+  - data/sandbox
+database_path: data/rdrs.db
+log_directory: logs
+report_directory: data/reports
+quarantine_directory: data/quarantine
+host: 127.0.0.1
+port: 8000
+window_seconds: 60
+poll_interval_seconds: 5
+simulation_mode: true
+process_termination_enabled: false
+thresholds:
+  modified_files_per_minute: 30
+  rename_count: 10
+  extension_change_count: 8
+  high_entropy: 7.2
+  cpu_percent: 80
+weights:
+  rapid_encryption: 40
+  mass_rename: 30
+  high_entropy: 25
+  cpu_spike: 15
+  unknown_program: 10

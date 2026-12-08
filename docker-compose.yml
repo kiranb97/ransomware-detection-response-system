@@ -1,0 +1,10 @@
+services:
+  rdrs:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config.yaml:/app/config.yaml:ro
+    command: ["python", "-m", "app.main", "--config", "config.yaml"]

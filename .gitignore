@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+config.yaml
+data/*.db
+data/reports/*
+data/quarantine/*
+logs/*
+!data/.gitkeep
+!data/reports/.gitkeep
+!data/quarantine/.gitkeep
+!logs/.gitkeep
